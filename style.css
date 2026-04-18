@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8fbff;
+    color: #333;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* Hero */
+.hero {
+    height: 85vh;
+    background: linear-gradient(135deg, #e0f2fe, #f0f9ff, #fae8e8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(126, 211, 252, 0.25), transparent);
+    top: -200px;
+    left: -150px;
+    border-radius: 50%;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.8rem;
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.6rem;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 45px;
+    background: #7dd3fc;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.2rem;
+    box-shadow: 0 10px 30px rgba(125, 211, 252, 0.4);
+    transition: 0.4s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    background: #67c3f2;
+}
+
+/* Навигация */
+.nav {
+    background: rgba(255,255,255,0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 25px 0;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #38bdf8;
+}
+
+/* Секции */
+.section {
+    padding: 110px 0;
+}
+
+.pastel {
+    background: #f0f9ff;
+}
+
+h2 {
+    font-size: 3.2rem;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #1e40af;
+}
+
+/* Карточки */
+.cards-grid, .tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card, .tip-card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 28px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+    transition: 0.4s;
+}
+
+.card:hover, .tip-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(125, 211, 252, 0.25);
+}
+
+.emoji {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+/* Таймлайн */
+.timeline {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline-item {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.year {
+    display: block;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* Дополнительные стили */
+.big-text {
+    font-size: 1.45rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.usage-list div {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.fact {
+    background: #e0f2fe;
+    padding: 30px 25px;
+    border-radius: 25px;
+    font-size: 1.25rem;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(125, 211, 252, 0.15);
+}
+
+.eco-text {
+    font-size: 1.35rem;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 60px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+footer {
+    background: #e0f2fe;
+    text-align: center;
+    padding: 80px 20px;
+    color: #1e40af;
+    font-size: 1.1rem;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 3.5rem; }
+    h2 { font-size: 2.6rem; }
+    .nav ul { gap: 20px; font-size: 0.95rem; }
+}
